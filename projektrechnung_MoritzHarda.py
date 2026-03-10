@@ -1,17 +1,19 @@
 # Moritz Harda 1AHELS
 # Projektrechnung Nr.: 13
-
+# https://github.com/MoritzHarda/Projektrechnung
 
 # Parallelschaltungsformeln
 def par2(a,b):
     return (a*b)/(a+b)
 
-def ser(a,b):
-    return a+b
-
 def par3(a,b,c):
     p = par2(a,b)
     return par2(p,c)
+
+
+# Serienschaltungsformel
+def ser(a,b):
+    return a+b
 
 
 # Stromteilerformeln
@@ -124,4 +126,5 @@ rechnung(5,1000,1500,2200,2700,3300,5600,4700,8200,6800,10000,"Normwerte")
 
 
 #Messwerte 
+
 rechnung(5,993,1490,2183,2680,3275,5580,4671,8170,6770,9980,"Messwerte")
